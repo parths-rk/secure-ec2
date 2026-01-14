@@ -3,6 +3,13 @@
 terraform.tfstate*
 terraform.tfvars
 
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+
 # Editor / OS
 .vscode/
 *.log

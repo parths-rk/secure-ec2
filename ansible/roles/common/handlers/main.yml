@@ -1,0 +1,3 @@
+- name: reload common config
+  debug:
+    msg: "Handler executed: configuration would be reloaded on EC2"

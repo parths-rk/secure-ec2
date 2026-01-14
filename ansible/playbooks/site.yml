@@ -1,0 +1,6 @@
+- name: Apply common configuration
+  hosts: local
+  gather_facts: false
+
+  roles:
+    - common

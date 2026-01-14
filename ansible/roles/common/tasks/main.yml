@@ -1,0 +1,4 @@
+- name: Verify Ansible role execution with variables
+  debug:
+    msg: "Project={{project_name}}, Env={{env_name}}, Owner={{owner}}"
+  notify: reload common config  
