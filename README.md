@@ -67,5 +67,20 @@ Secure EC2 Server
 - ansible/ → Configuration management
 - screenshots/ → Local testing and future cloud proof
 
+## Repository Structure
+secure-ec2-terraform-ansible
+│
+├── terraform
+│   ├── main.tf
+│   ├── variables.tf
+│   └── outputs.tf
+│
+├── ansible
+│   ├── inventory.yml
+│   ├── ansible.cfg
+│   └── roles
+│
+└── README.md
+
 ## Screenshots
 See screenshots folder (local setup and automation preparation).
