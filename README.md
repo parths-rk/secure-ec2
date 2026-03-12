@@ -42,7 +42,27 @@ This project represents an infrastructure + configuration automation lab, with c
 - Firewall active
 - Docker installed
 
-## Structure
+
+## Project Architecture
+Developer
+   │
+   │ Run Terraform
+   ▼
+AWS Infrastructure
+   │
+   ├── EC2 Instance
+   ├── Security Group
+   ├── SSH Access
+   │
+   ▼
+Ansible Configuration
+   │
+   ├── Install required packages
+   ├── Configure firewall
+   ├── Apply security hardening
+   │
+   ▼
+Secure EC2 Server
 - terraform/ → Infrastructure as Code
 - ansible/ → Configuration management
 - screenshots/ → Local testing and future cloud proof
